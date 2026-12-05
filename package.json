@@ -1,0 +1,12 @@
+{
+  "name": "hmd-contribution-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "preview": "node --experimental-strip-types src/index.ts preview",
+    "generate": "node --experimental-strip-types src/index.ts generate",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
